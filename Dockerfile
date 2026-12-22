@@ -1,4 +1,4 @@
-FROM pretix/standalone:2026.10.1
+FROM pretix/standalone:2026.10.2
 
 USER root
 
